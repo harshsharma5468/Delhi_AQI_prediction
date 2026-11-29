@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0",
   "target": "AQI at next valid hourly observation",
-  "trained_at_utc": "2026-11-29T02:48:52.323757+00:00",
+  "trained_at_utc": "2026-11-29T11:30:19.590548+00:00",
   "python": "3.11.18",
   "sklearn": "1.5.2",
   "metrics": {
-    "mae": 6.28,
-    "rmse": 10.07,
-    "coverage_80": 77.2,
+    "mae": 6.29,
+    "rmse": 9.9,
+    "coverage_80": 79.4,
     "test_rows": 457
   }
 }
