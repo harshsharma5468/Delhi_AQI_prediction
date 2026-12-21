@@ -2,7 +2,7 @@
 
 A portfolio-grade air-quality intelligence project for Delhi: CPCB-style AQI estimation, multi-point live-data aggregation, data-quality monitoring, and an uncertainty-aware one-hour forecast.
 
-Live app: https://delhiaqiprediction-oqtovurfmqkjew82fym3nk.streamlit.app/
+Published app link (availability not independently checked): https://delhiaqiprediction-oqtovurfmqkjew82fym3nk.streamlit.app/
 
 ## Advanced capabilities
 
@@ -23,6 +23,19 @@ Six Delhi grid points → median aggregation → versioned hourly dataset → CP
 ## Forecast design
 
 Inputs include current pollutant readings, cyclic hour/day-of-week variables, AQI lags and rolling AQI. The system reports MAE, RMSE and empirical 80% interval coverage on a held-out future time period.
+
+## Recorded forecast evaluation
+
+The committed [model metadata](models/aqi_forecaster.json) records the following held-out results for the model trained on 21 December 2026 (UTC):
+
+| Metric | Recorded result |
+|---|---:|
+| Mean absolute error | 6.67 AQI points |
+| Root mean squared error | 10.91 AQI points |
+| Empirical coverage of nominal 80% interval | 75.8% |
+| Test observations | 459 |
+
+These are stored artifact results, not a fresh run. Coverage below the nominal target is a calibration limitation. See [training code](train_forecaster.py) and model metadata for methodology and updated values after retraining.
 
 ## Run locally
 
