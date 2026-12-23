@@ -3507,3 +3507,4 @@ datetime_utc,location_name,aqi_owm,co,no,no2,o3,so2,pm25,pm10,nh3,source,aggrega
 2026-12-22 08:00:00+00:00,Delhi multi-point median,5.0,496.225,0.425,3.93,134.36,3.395,131.77,156.925,0.0,OpenWeather,median,6.0,6.0,100.0
 2026-12-22 13:00:00+00:00,Delhi multi-point median,5.0,1022.695,0.0,30.105,49.555,3.905,202.105,234.915,3.89,OpenWeather,median,6.0,6.0,100.0
 2026-12-22 20:00:00+00:00,Delhi multi-point median,5.0,1270.1950000000002,0.01,23.79,17.27,2.645,239.07,270.375,3.97,OpenWeather,median,6.0,6.0,100.0
+2026-12-23 01:00:00+00:00,Delhi multi-point median,5.0,1407.32,0.14,17.555,13.5,1.77,264.96500000000003,290.655,1.59,OpenWeather,median,6.0,6.0,100.0
