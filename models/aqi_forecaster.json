@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "target": "AQI at next valid hourly observation",
-  "trained_at_utc": "2026-12-30T10:18:36.910965+00:00",
+  "trained_at_utc": "2026-12-30T18:16:34.834165+00:00",
   "python": "3.11.18",
   "sklearn": "1.5.2",
   "metrics": {
