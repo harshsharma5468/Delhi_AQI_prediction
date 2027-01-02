@@ -3556,3 +3556,4 @@ datetime_utc,location_name,aqi_owm,co,no,no2,o3,so2,pm25,pm10,nh3,source,aggrega
 2027-01-02 00:00:00+00:00,Delhi multi-point median,5.0,927.94,0.0,14.66,59.85,2.325,144.16,186.84,4.37,OpenWeather,median,6.0,6.0,100.0
 2027-01-02 07:00:00+00:00,Delhi multi-point median,5.0,554.01,0.65,4.984999999999999,135.5,4.365,90.605,114.28,2.215,OpenWeather,median,6.0,6.0,100.0
 2027-01-02 08:00:00+00:00,Delhi multi-point median,5.0,554.46,0.48,4.555,143.73,4.525,94.575,117.545,2.56,OpenWeather,median,6.0,6.0,100.0
+2027-01-02 15:00:00+00:00,Delhi multi-point median,5.0,1013.29,0.0,26.81,56.72,4.26,136.89499999999998,163.07,6.14,OpenWeather,median,6.0,6.0,100.0
